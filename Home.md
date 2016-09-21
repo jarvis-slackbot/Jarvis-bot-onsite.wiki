@@ -11,7 +11,7 @@ https://www.npmjs.com/package/slackbot
 --Tips--
 tutorials: https://botwiki.org/tutorials/slackbots/
 https://www.fullstackpython.com/blog/build-first-slack-bot-python.html
-How To Write a Slack Bot — with Python Code Examples: https://medium.com/@julianmartinez/how-to-write-a-slack-bot-with-python-code-examples-4ed354407b98
+* How To Write a Slack Bot — with Python Code Examples: https://medium.com/@julianmartinez/how-to-write-a-slack-bot-with-python-code-examples-4ed354407b98
 Tips:https://medium.com/@julianmartinez/how-to-write-a-slack-bot-end-to-end-d6a8542c854b
 NorisBot: https://scotch.io/tutorials/building-a-slack-bot-with-node-js-and-chuck-norris-super-powers
 slackbot with node: https://www.sitepoint.com/custom-slackbot-with-node/
