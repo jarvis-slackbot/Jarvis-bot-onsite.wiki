@@ -32,6 +32,19 @@ http://docs.aws.amazon.com/AWSEC2/latest/APIReference/Welcome.html
 https://aws.amazon.com/api-gateway/
 http://docs.aws.amazon.com/AWSEC2/latest/APIReference/making-api-requests.html
 Health Check: http://docs.aws.amazon.com/Route53/latest/DeveloperGuide/health-checks-creating-deleting.html
+
+======== JENKINS API ========
+http://javadoc.jenkins-ci.org/
+https://wiki.jenkins-ci.org/display/JENKINS/Remote+access+API
+
+https://github.com/jenkinsci
+https://jenkins.io/doc/
+
+https://jenkinsapi.readthedocs.io/en/latest/
+https://www.npmjs.com/package/jenkins-api
+Jenkins with Github: https://jenkins.io/solutions/github/
+Jenkins with JAVA: https://jenkins.io/solutions/java/
 ======== a ========
 
 
+======== a ========
