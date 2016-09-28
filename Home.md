@@ -44,7 +44,7 @@ https://jenkinsapi.readthedocs.io/en/latest/
 https://www.npmjs.com/package/jenkins-api
 Jenkins with Github: https://jenkins.io/solutions/github/
 Jenkins with JAVA: https://jenkins.io/solutions/java/
-======== a ========
-
+======== Get back to this ========
+Setting up Jenkins/Slack: https://jarvis-bot.slack.com/services/B2H9YJUC8?added=1
 
 ======== a ========
