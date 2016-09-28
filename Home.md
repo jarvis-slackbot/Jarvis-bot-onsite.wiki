@@ -23,5 +23,15 @@ SlackTeam: Jarvis-bot
 * build/publish bot: https://www.youtube.com/watch?v=Qi2G3M1qNk8&index=21&list=PL-_PnkxkcRXl1glUfRfkD0gQhb1WMXSgp
 * Slack Apps: Best Practices & Use Cases: https://www.youtube.com/watch?v=xstx2YBe3LA
 
-**Good Watch**
+**Good Watch/List**
 //tbd
+
+
+======= Amazon Web Services (AWS) API ========
+http://docs.aws.amazon.com/AWSEC2/latest/APIReference/Welcome.html
+https://aws.amazon.com/api-gateway/
+http://docs.aws.amazon.com/AWSEC2/latest/APIReference/making-api-requests.html
+Health Check: http://docs.aws.amazon.com/Route53/latest/DeveloperGuide/health-checks-creating-deleting.html
+======== a ========
+
+
