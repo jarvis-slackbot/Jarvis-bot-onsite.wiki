@@ -47,4 +47,15 @@ Jenkins with JAVA: https://jenkins.io/solutions/java/
 ======== Get back to this ========
 Setting up Jenkins/Slack: https://jarvis-bot.slack.com/services/B2H9YJUC8?added=1
 
+======== LOOK INTO! ========
+See #2: https://medium.com/product-hunt/20-slack-apps-you-ll-love-a295ef2c0f9c#.mfa1g3nmp
+
+
+======== a ========
+
+
+======== a ========
+
+
+
 ======== a ========
