@@ -6,5 +6,5 @@ Research Material
  * []()
 2. Somewhat credible (you looked)
 
-3. Reference Worthy (note down what it is)
+3. Reference Worthy (note down what it is too)
 
