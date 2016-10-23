@@ -4,8 +4,8 @@
 Research Material
 
 1. Just List out Links
+ * [Amazon Lambda Main Page](https://aws.amazon.com/lambda/?sc_channel=PS&sc_campaign=acquisition_US&sc_publisher=google&sc_medium=lambda_b&sc_content=lambda_e&sc_detail=amazon%20lambda&sc_category=lambda&sc_segment=145499617149&sc_matchtype=e&sc_country=US&s_kwcid=AL!4422!3!145499617149!e!!g!!amazon%20lambda&ef_id=V5e4aQAABCVRUit2:20161023055042:s)
  * [Amazon Lambda Getting Started](https://aws.amazon.com/lambda/getting-started/)
- * []()
 2. Somewhat credible (you looked)
 
 3. Reference Worthy (note down what it is too)
