@@ -1,12 +1,12 @@
 See the other pages..
 
-example wiki: 
+##example wiki: 
  * [example1](https://github.com/spring-projects/spring-framework/wiki)
  * [Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
  * []()
  * []()
  * []()
 
-other refs
+##other refs
  * [git cheat sheet](https://gist.github.com/hofmannsven/6814451) use if needed.
  * []()
