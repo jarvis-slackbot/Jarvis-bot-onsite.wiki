@@ -18,7 +18,7 @@ SlackTeam: Jarvis-bot
 * slack bot with botkit: http://altitudelabs.com/blog/create-a-slackbot-using-botkit/
 
 --Youtube videos--
-* Hello to first slackbot: https://www.youtube.com/watch?v=BWaTYiTbv7Q
+* video based on [article](http://devdactic.com/first-slackbot/) from devdatic; Hello to first slackbot: https://www.youtube.com/watch?v=BWaTYiTbv7Q
 * python: https://www.youtube.com/watch?v=7jwwhk5W56A
 * build/publish bot: https://www.youtube.com/watch?v=Qi2G3M1qNk8&index=21&list=PL-_PnkxkcRXl1glUfRfkD0gQhb1WMXSgp
 * Slack Apps: Best Practices & Use Cases: https://www.youtube.com/watch?v=xstx2YBe3LA
