@@ -2,9 +2,6 @@
 Research Material
 
 1. Just List out Links
- * [text](#)
+ * [Intro to Jenkins](https://www.quora.com/What-is-Jenkins-When-and-why-is-it-used)
  * []()
-2. Somewhat credible (you looked)
-
-3. Reference Worthy (note down what it is too)
 
