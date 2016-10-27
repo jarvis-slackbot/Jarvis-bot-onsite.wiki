@@ -3,5 +3,8 @@ Research Material
 
 1. Just List out Links
  * [Intro to Jenkins](https://www.quora.com/What-is-Jenkins-When-and-why-is-it-used)
- * []()
+ * [Using Jenkins](https://jenkinsapi.readthedocs.io/en/latest/using_jenkinsapi.html)
+ * [Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/Home)
+ * [Jenkins Documentation](https://jenkins.io/doc/)
+ * [Jenkins-API](https://www.npmjs.com/package/jenkins-api)
 
