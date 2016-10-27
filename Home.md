@@ -9,6 +9,8 @@ See the other pages..
 
 ##other refs
  * [git cheat sheet](https://gist.github.com/hofmannsven/6814451) use if needed.
- * [register as developer on slack to get API updates](https://api.slack.com/register)(includes a link where to submit slack apps)
+ * [Slack API](https://api.slack.com/)
+   * [Bot Users](https://api.slack.com/bot-users)
+   * [Register](https://api.slack.com/register) -- includes link for submitting apps
  * []()
  * []()
