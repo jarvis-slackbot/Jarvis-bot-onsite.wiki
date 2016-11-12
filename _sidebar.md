@@ -11,15 +11,17 @@
 
 
 #References
-[AWS Refs](#Other Refs)  
+[[Test|yup]]()  
 
-Jenkins Refs  
+[AWS Refs](/Amazon-Web-Services)  
 
-SlackBot Refs  
+[Jenkins Refs](/Jenkins)  
 
-[Other Refs](#AWS Refs)  
+[SlackBot Refs](/SlackBot)  
 
-to organize...Random Sites...  
+[Other Refs]](/Other-(frameworks,-examples,-etc))  
+
+[to organize...Random Sites...](/to-organize-(RANDOM-WEBSITES))  
 
 
 
