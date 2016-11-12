@@ -10,7 +10,7 @@ Research Material
 
 3. Reference Worthy (note down what it is too)
 
-#---------------------------------------------
+#-----Below is extension of #1 (just a list)--------
  * [Slack API](https://api.slack.com/)
    * [Bot Users](https://api.slack.com/bot-users)
    * [Register](https://api.slack.com/register) -- includes link for submitting apps
