@@ -20,5 +20,3 @@ Research Material
 
 #-----Below is extension of #1 (just a list)--------
  * [](#)
- * [](#)
- * [](#)
