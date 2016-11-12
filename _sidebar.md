@@ -4,7 +4,7 @@
 
 
 # General
-[Downloading]()
+[Download]()
 
 [FAQ]()
 
