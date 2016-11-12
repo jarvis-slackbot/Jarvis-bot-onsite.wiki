@@ -8,3 +8,17 @@ Research Material
  * [Jenkins Documentation](https://jenkins.io/doc/)
  * [Jenkins-API](https://www.npmjs.com/package/jenkins-api)
 
+2. Somewhat credible (you looked)
+ * [](#)
+
+3. Reference Worthy (note down what it is too)
+ * []()
+   * note: 
+ * []()
+   * note: 
+
+
+#-----Below is extension of #1 (just a list)--------
+ * [](#)
+ * [](#)
+ * [](#)
