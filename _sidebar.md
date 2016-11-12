@@ -1,22 +1,41 @@
 # Pages
 [Home](https://github.com/jarvis-slackbot/Jarvis-bot_onsite/wiki)
 
+
+
 # General
-Downloading
-FAQ
+[Downloading]()
+
+[FAQ]()
+
+
 
 #References
 AWS Refs
+
 Jenkins Refs
+
 SlackBot Refs
+
 Other Refs
+
 to organize...Random Sites...
+
+
 
 [//]: # (#Development)
 
+
+
 [//]: # (#Build/Distribution)
+
+
 
 [//]: # (#Concepts)
 
+
+
 [//]: # (#Release Process)
+
+
 
