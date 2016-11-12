@@ -8,8 +8,10 @@ Research Material
  * Amazon Machine Images - HVM vs PV
     * [something about aws's hvm vs pv ](http://cloudacademy.com/blog/aws-ami-hvm-vs-pv-paravirtual-amazon/)
     * [aws docs](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/virtualization_types.html)
+
 2. Somewhat credible (you looked)
  * [Training Intro Series](https://aws.amazon.com/training/intro_series/)
+
 3. Reference Worthy (note down what it is too)
  * [.]()
    * note: 
