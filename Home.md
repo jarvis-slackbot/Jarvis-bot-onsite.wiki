@@ -1,8 +1,3 @@
-# Pages
-[Home](https://github.com/jarvis-slackbot/Jarvis-bot_onsite/wiki)
-
-
-
 # General
 [Download]()
 
