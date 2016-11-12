@@ -1,4 +1,5 @@
 # Pages
+[Home](https://github.com/jarvis-slackbot/Jarvis-bot_onsite/wiki)
 
 -text area 
 -for sidebar  
