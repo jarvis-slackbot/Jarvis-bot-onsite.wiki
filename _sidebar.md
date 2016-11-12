@@ -11,13 +11,13 @@
 
 
 #References
-[[AWS Refs|Amazon-Web-Services]]
+[[AWS|Amazon-Web-Services]]
 
-[[Jenkins Refs|Jenkins]]  
+[[Jenkins|Jenkins]]  
 
-[[SlackBot Refs]|SlackBot]]  
+[[SlackBot]|SlackBot]]  
 
-[[Other Refs]]|Other-(frameworks,-examples,-etc)]]  
+[[Other-(frameworks,-examples,-etc)]]|Other-(frameworks,-examples,-etc)]]  
 
 [[to organize...Random Sites...]|to-organize-(RANDOM-WEBSITES)]]  
 
