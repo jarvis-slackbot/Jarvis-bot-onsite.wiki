@@ -17,9 +17,9 @@
 
 [[SlackBot|SlackBot]]  
 
-[[Other-(frameworks,-examples,-etc)]]|Other-(frameworks,-examples,-etc)]]  
+[[Other-(frameworks,-examples,-etc)|Other-(frameworks,-examples,-etc)]]  
 
-[[to organize...Random Sites...]|to-organize-(RANDOM-WEBSITES)]]  
+[[to organize...Random Sites...|to-organize-(RANDOM-WEBSITES)]]  
 
 
 
