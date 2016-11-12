@@ -11,13 +11,13 @@
 
 
 #References
-[AWS Refs](#sup)  
+[AWS Refs](#Other Refs)  
 
 Jenkins Refs  
 
 SlackBot Refs  
 
-Other Refs  
+[Other Refs](#AWS Refs)  
 
 to organize...Random Sites...  
 
