@@ -12,10 +12,11 @@ SlackBot Refs
 Other Refs
 to organize...Random Sites...
 
-#Development
+[//]: # (#Development)
 
-#Build/Distribution
+[//]: # (#Build/Distribution)
 
-#Concepts
+[//]: # (#Concepts)
 
-#Release Process
+[//]: # (#Release Process)
+
