@@ -15,7 +15,7 @@
 
 [[Jenkins|Jenkins]]  
 
-[[SlackBot]|SlackBot]]  
+[[SlackBot|SlackBot]]  
 
 [[Other-(frameworks,-examples,-etc)]]|Other-(frameworks,-examples,-etc)]]  
 
