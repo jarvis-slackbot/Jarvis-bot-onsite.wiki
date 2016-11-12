@@ -11,9 +11,6 @@
 
 
 #References
-[[CreatePage|new]]()  
-[[Test|yup]](#)  
-
 [AWS Refs](/Amazon-Web-Services)  
 
 [Jenkins Refs](/Jenkins)  
@@ -24,6 +21,7 @@
 
 [to organize...Random Sites...](/to-organize-(RANDOM-WEBSITES))  
 
+[[CreatePage|new]]()
 
 
 [//]: # (#Development)
