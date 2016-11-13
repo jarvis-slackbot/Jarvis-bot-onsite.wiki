@@ -20,6 +20,11 @@ Research Material
 
 
 #-----Below is extension of #1 (just a list)--------
- * [](#)
- * [](#)
+ * [AWS Developer Guide](http://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html)
+ * [Tutoials to Use Amazon API Gateway](http://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-tutorials.html)
+ * [Start Developing with Amazon Web Services](https://aws.amazon.com/developers/getting-started/?nc2=h_l2_d)
+ * [DevOps and AWS](https://aws.amazon.com/devops/?nc2=h_l2_d)
+ * [AWS CLI](https://aws.amazon.com/cli/)
+ * [AWS DevOps Tutorials](https://aws.amazon.com/devops/resources/#guides)
+ * []()
  * [](#)
