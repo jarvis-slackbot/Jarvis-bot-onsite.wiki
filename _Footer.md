@@ -1,1 +1,1 @@
---footer--
+By Doug Carroll, Hanchoel Cho, Stephen Garcia, Saul Lopez
