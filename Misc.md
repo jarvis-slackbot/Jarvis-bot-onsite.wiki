@@ -8,8 +8,8 @@ Research Material
 
 ##Git
  * [git cheat sheet](https://gist.github.com/hofmannsven/6814451) use if needed.
- * []()
-
+ * [ssh/http](https://help.github.com/articles/changing-a-remote-s-url/)
+ * [](#)
 
 #-----To be ordered (just a list)--------
  * [](#)
