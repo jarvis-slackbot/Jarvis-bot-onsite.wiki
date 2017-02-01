@@ -2,8 +2,8 @@
 Research Material
 
 ##GitHub Wiki / Markdown: 
- * [Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
- * [example1](https://github.com/spring-projects/spring-framework/wiki)
+ * [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+ * [Markdown side-panel example1](https://github.com/spring-projects/spring-framework/wiki)
  * []()
 
 ##Git
@@ -12,4 +12,6 @@ Research Material
  * [](#)
 
 #-----To be ordered (just a list)--------
+ * [Brackets shortcuts](https://github.com/adobe/brackets/wiki/Brackets-Shortcuts)
+ * [](#)
  * [](#)
