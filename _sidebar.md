@@ -19,7 +19,7 @@
 
 [[Other-(frameworks,-examples,-etc)|BOTS-(frameworks,-examples,-etc)]]  
 
-[[cheatsheets Misc|Misc]]
+[[Misc - cheatsheets etc.|Misc]]
 
 [[to organize...Random Sites...|to-organize-(RANDOM-WEBSITES)]]  
 
