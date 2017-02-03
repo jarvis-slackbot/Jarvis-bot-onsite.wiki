@@ -2,6 +2,12 @@
 
 npm doc https://docs.npmjs.com/cli
 
+To cover asynch concept and get use to callback format: https://nodeschool.io/  
+`npm install -g learnyounode`
+
+Practice npm: https://nodeschool.io/  
+`npm install -g how-to-npm`
+
 16-22 https://www.youtube.com/watch?v=WH5qsGnFkBM&list=PL6gx4Cwl9DGBMdkKFn3HasZnnAqVjzHn_&index=16
 
 31-34, 45-, 49 node essential, then express https://www.youtube.com/watch?v=h3o8PdCW0-A&list=PLVjmhljdg0BEj7EpSXaxYJiCWwHwXhuV1&index=30
@@ -66,8 +72,6 @@ t2.-sdk for browser-AWS SDK for JavaScript in the Browser.url https://aws.amazon
 
 
 #JavaScript 
-
-to cover asynch concept and get use to callback format https://nodeschool.io/ learnyounode https://www.npmjs.com/package/learnyounode
 
  ##Design Patterns
 
