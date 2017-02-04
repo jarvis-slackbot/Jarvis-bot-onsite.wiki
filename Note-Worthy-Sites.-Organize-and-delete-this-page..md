@@ -15,6 +15,14 @@ Practice npm: https://nodeschool.io/
 Practice and explore express.js framework: https://nodeschool.io/  
 `npm install -g expressworks`
 
+* https://www.tutorialspoint.com/expressjs/index.htm
+
+* https://www.tutorialspoint.com/expressjs/expressjs_hello_world.htm
+
+* https://www.tutorialspoint.com/expressjs/expressjs_best_practices.htm
+
+* https://www.tutorialspoint.com/nodejs/nodejs_express_framework.htm
+
 Practice bash: https://nodeschool.io/  
 `npm install -g learnyoubash`
 
