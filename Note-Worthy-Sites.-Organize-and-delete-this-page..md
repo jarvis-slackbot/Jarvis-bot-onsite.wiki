@@ -8,6 +8,12 @@ To cover asynch concept and get use to callback format: https://nodeschool.io/
 Practice npm: https://nodeschool.io/  
 `npm install -g how-to-npm`
 
+Practice and explore express.js framework: https://nodeschool.io/  
+`npm install -g expressworks`
+
+Practice bash: https://nodeschool.io/  
+`npm install -g learnyoubash`
+
 16-22 https://www.youtube.com/watch?v=WH5qsGnFkBM&list=PL6gx4Cwl9DGBMdkKFn3HasZnnAqVjzHn_&index=16
 
 31-34, 45-, 49 node essential, then express https://www.youtube.com/watch?v=h3o8PdCW0-A&list=PLVjmhljdg0BEj7EpSXaxYJiCWwHwXhuV1&index=30
