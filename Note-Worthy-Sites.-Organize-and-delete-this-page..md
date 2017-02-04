@@ -1,12 +1,16 @@
 #Node
 
-npm doc https://docs.npmjs.com/cli
-
 To cover asynch concept and get use to callback format: https://nodeschool.io/  
 `npm install -g learnyounode`
 
 Practice npm: https://nodeschool.io/  
 `npm install -g how-to-npm`
+
+npm doc: https://docs.npmjs.com/cli
+
+nodejs npm: https://www.tutorialspoint.com/nodejs/nodejs_npm.htm
+
+node quick guide: https://www.tutorialspoint.com/nodejs/nodejs_quick_guide.htm
 
 Practice and explore express.js framework: https://nodeschool.io/  
 `npm install -g expressworks`
@@ -16,7 +20,7 @@ Practice bash: https://nodeschool.io/
 
 31-34, 45-, 49 node essential, then express https://www.youtube.com/watch?v=h3o8PdCW0-A&list=PLVjmhljdg0BEj7EpSXaxYJiCWwHwXhuV1&index=30
 
-https://www.tutorialspoint.com/nodejs/nodejs_quick_guide.htm
+
 
 
 #Claudia
