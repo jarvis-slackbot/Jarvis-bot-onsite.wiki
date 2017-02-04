@@ -6,11 +6,11 @@ To cover asynch concept and get use to callback format: https://nodeschool.io/
 Practice npm: https://nodeschool.io/  
 `npm install -g how-to-npm`
 
-npm doc: https://docs.npmjs.com/cli
+* npm doc: https://docs.npmjs.com/cli
 
-nodejs npm: https://www.tutorialspoint.com/nodejs/nodejs_npm.htm
+* nodejs npm: https://www.tutorialspoint.com/nodejs/nodejs_npm.htm
 
-node quick guide: https://www.tutorialspoint.com/nodejs/nodejs_quick_guide.htm
+* node quick guide: https://www.tutorialspoint.com/nodejs/nodejs_quick_guide.htm
 
 Practice and explore express.js framework: https://nodeschool.io/  
 `npm install -g expressworks`
