@@ -14,8 +14,6 @@ Practice and explore express.js framework: https://nodeschool.io/
 Practice bash: https://nodeschool.io/  
 `npm install -g learnyoubash`
 
-16-22 https://www.youtube.com/watch?v=WH5qsGnFkBM&list=PL6gx4Cwl9DGBMdkKFn3HasZnnAqVjzHn_&index=16
-
 31-34, 45-, 49 node essential, then express https://www.youtube.com/watch?v=h3o8PdCW0-A&list=PLVjmhljdg0BEj7EpSXaxYJiCWwHwXhuV1&index=30
 
 https://www.tutorialspoint.com/nodejs/nodejs_quick_guide.htm
