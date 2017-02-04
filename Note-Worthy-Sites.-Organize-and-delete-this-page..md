@@ -3,6 +3,8 @@
 To cover asynch concept and get use to callback format: https://nodeschool.io/  
 `npm install -g learnyounode`
 
+##npm
+
 Practice npm: https://nodeschool.io/  
 `npm install -g how-to-npm`
 
@@ -11,6 +13,8 @@ Practice npm: https://nodeschool.io/
 * nodejs npm: https://www.tutorialspoint.com/nodejs/nodejs_npm.htm
 
 * node quick guide: https://www.tutorialspoint.com/nodejs/nodejs_quick_guide.htm
+
+##express
 
 Practice and explore express.js framework: https://nodeschool.io/  
 `npm install -g expressworks`
@@ -23,11 +27,12 @@ Practice and explore express.js framework: https://nodeschool.io/
 
 * https://www.tutorialspoint.com/nodejs/nodejs_express_framework.htm
 
+##bash
+
 Practice bash: https://nodeschool.io/  
 `npm install -g learnyoubash`
 
 31-34, 45-, 49 node essential, then express https://www.youtube.com/watch?v=h3o8PdCW0-A&list=PLVjmhljdg0BEj7EpSXaxYJiCWwHwXhuV1&index=30
-
 
 
 
@@ -85,6 +90,11 @@ t0.-javascript-JavaScript Developer Center.url https://aws.amazon.com/javascript
 t1.-sdk for node js-AWS SDK for JavaScript in Node.js.url https://aws.amazon.com/sdk-for-node-js/
 
 t2.-sdk for browser-AWS SDK for JavaScript in the Browser.url https://aws.amazon.com/sdk-for-browser/
+
+
+#Slack--empty
+
+
 
 
 #JavaScript 
