@@ -74,7 +74,7 @@ sdk2. S3 http://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/S3.html
 
 sdk3. RDS http://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/RDS.html
 
-##documentation
+##documentation (not sdk info)
 d0.AWS Documentation.url https://aws.amazon.com/documentation/
 
 d1.AWS SDK for JavaScript Documentation.url https://aws.amazon.com/documentation/sdk-for-javascript/
