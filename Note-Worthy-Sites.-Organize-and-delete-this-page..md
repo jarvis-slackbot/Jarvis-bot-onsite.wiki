@@ -65,6 +65,15 @@ c3.claudia-bot-builder-SLACK_DELAYED_REPLY_BUILDER.md at master '$'\302\267'' cl
 
 0b. Writing JavaScript Applications with the AWS SDK (TLS303) - AWS re-Invent 2013 - YouTube.url https://www.youtube.com/watch?v=fpaEA6FM8K0&t=140s
 
+##Go to link; contains javascript SDK info
+sdk0. SDK Main Page http://docs.aws.amazon.com/AWSJavaScriptSDK/latest/
+
+sdk1. EC2 http://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/EC2.html
+
+sdk2. S3 http://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/S3.html
+
+sdk3. RDS http://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/RDS.html
+
 ##documentation
 d0.AWS Documentation.url https://aws.amazon.com/documentation/
 
